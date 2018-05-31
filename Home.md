@@ -6,7 +6,7 @@
 > \# lspci | grep -i VGA
 
 ### 3 Download driver from nvidia website
-![avatar](./1.png)
+![avatar](https://github.com/linlinge/note-for-openstack/blob/master/1.png)
 
 ### 4 Disable the Nouveau kernel driver  
 #### 4.1 edit /etc/modprobe.d/blacklist-nouveau.conf  
